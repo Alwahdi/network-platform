@@ -1,0 +1,17 @@
+name: Operator preview checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  preview-tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: node --version
+      - run: node --check apps/operator-preview/app.mjs
+      - run: node --test apps/operator-preview/domain.test.mjs
