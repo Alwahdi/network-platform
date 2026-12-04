@@ -1,0 +1,15 @@
+name: Product or engineering work
+description: Define a small, verifiable change
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: User problem and evidence
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria, risks and non-goals
+    validations:
+      required: true

@@ -1,0 +1,2 @@
+# Security policy
+This is a public pre-release foundation. Report vulnerabilities privately to the repository owner using an authorized private channel. Do not post secrets, customer data or exploit details in public issues. No testing against live routers without explicit owner authorization and a documented scope. Production deployment is not supported. See docs/security/THREAT-MODEL.md. A real disclosure contact and incident rota must be established before launch.
